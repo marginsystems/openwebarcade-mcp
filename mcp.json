@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "openwebarcade": {
+      "type": "http",
+      "url": "https://openwebarcade.com/mcp"
+    }
+  }
+}

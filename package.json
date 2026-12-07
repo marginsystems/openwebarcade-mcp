@@ -1,0 +1,17 @@
+{
+  "name": "openwebarcade-mcp",
+  "version": "0.1.0",
+  "mcpName": "io.github.marginsystems/openwebarcade",
+  "description": "Open Web Arcade MCP server: submit a browser game to openwebarcade.com, upload its build and cover, ship new versions and edit its listing from your agent.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Margin Systems",
+  "homepage": "https://openwebarcade.com/agents",
+  "repository": { "type": "git", "url": "git+https://github.com/marginsystems/openwebarcade-mcp.git" },
+  "bugs": { "url": "https://github.com/marginsystems/openwebarcade-mcp/issues" },
+  "bin": { "openwebarcade-mcp": "bin/openwebarcade-mcp.mjs" },
+  "files": ["bin", "src", "README.md", "LICENSE", "server.json"],
+  "engines": { "node": ">=20" },
+  "keywords": ["mcp", "model-context-protocol", "mcp-server", "browser-games", "html5-games", "game-hosting", "indie-games", "openwebarcade", "ai-agent"],
+  "scripts": { "test": "node --test test/bridge.test.mjs" }
+}
