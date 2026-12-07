@@ -1,0 +1,19 @@
+{
+  "name": "openwebarcade",
+  "version": "0.1.0",
+  "description": "Open Web Arcade MCP server: submit a browser game to openwebarcade.com, upload its build and cover, ship new versions and edit its listing from your agent.",
+  "author": {
+    "name": "Margin Systems",
+    "url": "https://openwebarcade.com"
+  },
+  "homepage": "https://openwebarcade.com/agents",
+  "repository": "https://github.com/marginsystems/openwebarcade-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "browser-games",
+    "html5-games",
+    "game-hosting",
+    "openwebarcade"
+  ]
+}

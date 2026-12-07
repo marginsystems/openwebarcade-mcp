@@ -1,0 +1,42 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.marginsystems/openwebarcade",
+  "title": "Open Web Arcade",
+  "description": "Submit a browser game to Open Web Arcade, upload its build, ship new versions and edit its listing.",
+  "websiteUrl": "https://openwebarcade.com/agents",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/marginsystems/openwebarcade-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://openwebarcade.com/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "openwebarcade-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "OPENWEBARCADE_RELEASE_KEY",
+          "description": "Optional release key (owa_rk_...) for ship_version, check_version and edit_listing on a game you own",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "OPENWEBARCADE_URL",
+          "description": "Optional custom MCP endpoint URL (defaults to https://openwebarcade.com/mcp)",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

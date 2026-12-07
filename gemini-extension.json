@@ -1,0 +1,10 @@
+{
+  "name": "openwebarcade",
+  "version": "0.1.0",
+  "description": "Open Web Arcade MCP server: submit a browser game to openwebarcade.com, upload its build and cover, ship new versions and edit its listing from your agent.",
+  "mcpServers": {
+    "openwebarcade": {
+      "httpUrl": "https://openwebarcade.com/mcp"
+    }
+  }
+}
