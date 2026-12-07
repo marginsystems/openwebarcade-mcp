@@ -1,0 +1,32 @@
+name: Set MCP Registry status
+
+on:
+  workflow_dispatch:
+    inputs:
+      server:
+        description: Full server name, e.g. io.github.marginsystems/open-web-arcade
+        required: true
+      status:
+        description: active, deprecated or deleted
+        required: true
+        default: deprecated
+      message:
+        description: Why the status changed
+        required: false
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  status:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Install mcp-publisher
+        run: curl -fsSL "https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz" | tar xz mcp-publisher
+      - run: ./mcp-publisher login github-oidc
+      - run: ./mcp-publisher status --status "$STATUS" --message "$MESSAGE" --all-versions "$SERVER"
+        env:
+          SERVER: ${{ inputs.server }}
+          STATUS: ${{ inputs.status }}
+          MESSAGE: ${{ inputs.message }}

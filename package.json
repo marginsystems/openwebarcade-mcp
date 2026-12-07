@@ -1,7 +1,7 @@
 {
   "name": "openwebarcade-mcp",
   "version": "0.1.0",
-  "mcpName": "io.github.marginsystems/openwebarcade",
+  "mcpName": "io.github.marginsystems/open-web-arcade",
   "description": "Open Web Arcade MCP server: submit a browser game to openwebarcade.com, upload its build and cover, ship new versions and edit its listing from your agent.",
   "type": "module",
   "license": "MIT",

@@ -15,7 +15,7 @@ If it helps you, a star on this repo helps other game developers find it.
 | Agent docs | [`https://openwebarcade.com/agents`](https://openwebarcade.com/agents) |
 | Remote server (no sign-in) | `https://openwebarcade.com/mcp` |
 | Local stdio bridge | `npx -y openwebarcade-mcp` |
-| Official MCP Registry name | `io.github.marginsystems/openwebarcade` |
+| Official MCP Registry name | `io.github.marginsystems/open-web-arcade` |
 | npm | [`openwebarcade-mcp`](https://www.npmjs.com/package/openwebarcade-mcp) |
 
 ## Tools
